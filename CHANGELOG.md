@@ -1,5 +1,10 @@
 # Change Log
 
+## 1.2.5 (Dec 12, 2026)
+
+- Bump libtubus dependency to version 1.3.2
+- Bump libwormhole dependency to version 1.3.4
+
 ## 1.2.4 (Nov 11, 2026)
 
 - Upgrade of the plexus dependency to version 3.4.4
